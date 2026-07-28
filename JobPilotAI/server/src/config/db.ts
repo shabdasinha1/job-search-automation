@@ -1,0 +1,18 @@
+import mongoose from "mongoose";
+import { env } from "./env.ts";
+
+export const connectDB = async () => {
+    try {
+
+        await mongoose.connect(env.MONGODB_URI);
+
+        console.log("MongoDB Connected");
+
+    } catch (error) {
+
+        console.error(error);
+
+        process.exit(1);
+
+    }
+};

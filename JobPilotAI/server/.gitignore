@@ -1,0 +1,15 @@
+node_modules
+
+.env
+
+uploads/
+
+logs/
+
+reports/
+
+temp/
+
+coverage/
+
+dist/
